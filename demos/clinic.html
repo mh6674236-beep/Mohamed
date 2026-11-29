@@ -1,0 +1,57 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%232b1020%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2714%27 font-family=%27sans-serif%27 font-weight=%27800%27 fill=%27white%27 text-anchor=%27middle%27%3EMH%3C/text%3E%3C/svg%3E"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title data-title-ar="عيادة سمايل | نموذج تصميم" data-title-en="Smile Clinic | Design sample">Smile Clinic</title>
+<link rel="stylesheet" href="../demo-base.css">
+<style>
+body{background:#f4f9f8;color:#10302e}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 4vw;background:#fff;border-bottom:1px solid #e1eeec}
+.logo{font-size:20px;font-weight:600;color:#0b7a73}
+.nav a{margin-inline-start:22px;font-size:14px}
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:540px}
+.hero .t{padding:60px 4vw;display:flex;flex-direction:column;justify-content:center}
+.hero h1{font-size:clamp(32px,4.6vw,58px);line-height:1.2;font-weight:600}
+.hero p{margin:14px 0 26px;color:#4a6866;max-width:460px}
+.hero .ph{background:url(../ph/4687337.jpg) center/cover}
+.btn{background:#0b7a73;color:#fff;border:0;border-radius:10px;padding:13px 26px;cursor:pointer;font-weight:500;display:inline-block}
+section{padding:60px 4vw 10px}
+h2{font-size:30px;font-weight:600}
+.sub{color:#5d7a78;font-size:14px;margin:4px 0 24px}
+.sv{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.sv .c{background:#fff;border-radius:14px;overflow:hidden;border:1px solid #e1eeec}
+.sv .im{aspect-ratio:16/10;background-size:cover;background-position:center}
+.sv .b{padding:16px 18px}.sv b{font-weight:500;font-size:18px}.sv p{color:#5d7a78;font-size:14px;margin-top:4px}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:26px;background:#fff;border:1px solid #e1eeec;border-radius:18px;padding:30px;margin:0 4vw}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 16px}
+.chips button{border:1px solid #bcd8d5;background:#fff;border-radius:30px;padding:8px 18px;cursor:pointer}
+.chips button.on{background:#0b7a73;color:#fff;border-color:#0b7a73}
+.chips button:disabled{opacity:.35;text-decoration:line-through;cursor:not-allowed}
+.lbl{font-size:13px;color:#5d7a78}
+.info{background:#e5f3f1;border-radius:14px;padding:24px;align-self:start}
+.info div{padding:8px 0;border-bottom:1px solid #c9e2de;font-size:14px}.info div:last-child{border:0}
+footer{padding:34px 4vw;margin-top:50px;background:#10302e;color:#bcd8d5;font-size:14px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.hero .ph{min-height:260px;order:-1}.book{grid-template-columns:1fr;padding:20px}}
+</style></head><body>
+<div class="dbar"><a href="../index.html#websites" data-ar="→ رجوع" data-en="← Back">x</a><span class="tag" data-ar="نموذج تصميم بمحتوى تجريبي، مو موقع عميل" data-en="Design sample with demo content, not a client site">x</span><button class="langbtn">English</button></div>
+<div class="nav"><div class="logo">Smile Clinic</div><div><a href="#services" data-ar="الخدمات" data-en="Services">x</a><a href="#book" data-ar="احجز موعد" data-en="Book">x</a></div></div>
+<div class="hero"><div class="t"><h1 data-ar="عناية هادية بابتسامتك" data-en="Calm, careful dental care">x</h1><p data-ar="كشف وتنظيف وتبييض في عيادة نظيفة ومجهزة. احجز موعدك أونلاين في دقيقة." data-en="Checkups, cleaning and whitening in a clean, modern clinic. Book online in a minute.">x</p><div><a class="btn" href="#book" data-ar="احجز موعد" data-en="Book an appointment">x</a></div></div><div class="ph"></div></div>
+<section id="services"><h2 data-ar="الخدمات" data-en="Services">x</h2><div class="sub" data-ar="اللي بنقدمه" data-en="What we offer">x</div><div class="sv" id="sv"></div></section>
+<section><h2 data-ar="احجز موعد" data-en="Book an appointment">x</h2><div class="sub" data-ar="اختار اليوم والخدمة والوقت" data-en="Pick a day, a service and a time">x</div></section>
+<div class="book" id="book"><div><div class="lbl" data-ar="اليوم" data-en="Day">x</div><div class="chips" id="days"></div><div class="lbl" data-ar="الخدمة" data-en="Service">x</div><div class="chips" id="svc"></div><div class="lbl" data-ar="الوقت" data-en="Time">x</div><div class="chips" id="slots"></div><input class="fld" id="nm" data-ph-ar="الاسم" data-ph-en="Name"><input class="fld" id="ph" inputmode="tel" data-ph-ar="رقم الهاتف" data-ph-en="Phone"><button class="btn" id="ok" data-ar="تأكيد الموعد" data-en="Confirm appointment">x</button></div>
+<div class="info"><div data-ar="ساعات العمل: ١٠ص - ٨م" data-en="Hours: 10 AM to 8 PM">x</div><div data-ar="الأحد إلى الخميس" data-en="Sunday to Thursday">x</div><div data-ar="كشف أولي مع كل حجز جديد" data-en="Initial exam with every new booking">x</div><div data-ar="تأكيد الموعد برسالة" data-en="Confirmation by message">x</div></div></div>
+<footer><span>Smile Clinic</span><span data-ar="الصور من Pexels. المواعيد والخدمات تجريبية." data-en="Photos from Pexels. Slots and services are demo content.">x</span></footer>
+<div class="toast" id="ts"></div>
+<script src="../common.js"></script>
+<script>
+var $=function(i){return document.getElementById(i)};
+var D=[['sun','الأحد','Sun'],['mon','الاثنين','Mon'],['tue','الثلاثاء','Tue'],['wed','الأربعاء','Wed'],['thu','الخميس','Thu']];
+var S=[['check','كشف','Checkup','15771800','فحص شامل وأشعة عند اللزوم','A full exam and X-ray when needed'],['clean','تنظيف','Cleaning','6473194','إزالة الجير وتلميع لطيف','Gentle scaling and polish'],['white','تبييض','Whitening','12427085','تبييض آمن بجلسة واحدة','Safe whitening in one visit']];
+var AL=['09:00','10:00','11:30','12:00','16:00','17:30'],BUSY={sun:['10:00'],mon:['09:00','16:00'],tue:[],wed:['11:30','12:00'],thu:['17:30']};
+var st={day:'sun',svc:'check',slot:''};
+function render(){$('sv').innerHTML=S.map(function(s){return '<div class="c"><div class="im" style="background-image:url(../ph/'+s[3]+'.jpg)"></div><div class="b"><b>'+T(s[1],s[2])+'</b><p>'+T(s[4],s[5])+'</p></div></div>'}).join('');
+$('days').innerHTML=D.map(function(d){return '<button data-d="'+d[0]+'" class="'+(st.day===d[0]?'on':'')+'">'+T(d[1],d[2])+'</button>'}).join('');
+$('svc').innerHTML=S.map(function(s){return '<button data-v="'+s[0]+'" class="'+(st.svc===s[0]?'on':'')+'">'+T(s[1],s[2])+'</button>'}).join('');
+$('slots').innerHTML=AL.map(function(a){var b=BUSY[st.day].indexOf(a)>-1;return '<button data-s="'+a+'"'+(b?' disabled':'')+' class="'+(st.slot===a?'on':'')+'">'+a+'</button>'}).join('')}
+document.addEventListener('click',function(e){var b=e.target.closest('[data-d],[data-v],[data-s]');if(!b||b.disabled)return;if(b.dataset.d){st.day=b.dataset.d;st.slot=''}if(b.dataset.v)st.svc=b.dataset.v;if(b.dataset.s)st.slot=b.dataset.s;render()});
+function toast(m){var t=$('ts');t.textContent=m;t.classList.add('on');setTimeout(function(){t.classList.remove('on')},3800)}
+$('ok').onclick=function(){if(!st.slot||!$('nm').value.trim()||!$('ph').value.trim()){toast(T('اختار وقت واكتب الاسم ورقم الهاتف.','Pick a time and enter your name and phone.'));return}var d=D.find(function(x){return x[0]===st.day}),s=S.find(function(x){return x[0]===st.svc});toast(T('تم (نموذج): '+s[1]+' يوم '+d[1]+' الساعة '+st.slot+'. ما اتعملش موعد فعلي.','Done (sample): '+s[2]+' on '+d[2]+' at '+st.slot+'. No real appointment was made.'))};
+document.addEventListener('langchange',render);
+</script></body></html>

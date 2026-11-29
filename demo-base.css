@@ -1,0 +1,22 @@
+@import url(fonts/fonts.css);
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter','IBM Plex Sans Arabic',system-ui,sans-serif;font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased}
+[dir=rtl] body{line-height:1.95}
+[dir=rtl] *{letter-spacing:0!important}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+.dbar{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 4vw;background:#111;color:#fff;font-size:13px}
+.dbar a,.dbar button{background:none;border:1px solid #fff4;color:#fff;border-radius:20px;padding:5px 14px;cursor:pointer;font-size:13px}
+.dbar .tag{opacity:.75;font-size:12px;text-align:center;flex:1}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#111;color:#fff;padding:13px 20px;border-radius:12px;font-size:14px;max-width:90vw;z-index:50;display:none;text-align:center;box-shadow:0 8px 30px #0005}
+.toast.on{display:block}
+.modal{position:fixed;inset:0;background:#000a;display:none;align-items:center;justify-content:center;z-index:40;padding:16px}
+.modal.on{display:flex}
+.modal .box{background:#fff;color:#111;border-radius:16px;padding:28px;width:min(440px,100%)}
+.modal h3{font-size:22px;font-weight:600;margin-bottom:6px}
+.modal p{color:#666;font-size:14px;margin-bottom:16px}
+.fld{width:100%;border:1px solid #d9d9d9;border-radius:10px;padding:12px 14px;margin-bottom:10px;background:#fff}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

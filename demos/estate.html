@@ -1,0 +1,67 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%232b1020%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2714%27 font-family=%27sans-serif%27 font-weight=%27800%27 fill=%27white%27 text-anchor=%27middle%27%3EMH%3C/text%3E%3C/svg%3E"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title data-title-ar="هورايزن للعقارات | نموذج تصميم" data-title-en="Horizon Residences | Design sample">Horizon Residences</title>
+<link rel="stylesheet" href="../demo-base.css">
+<style>
+body{background:#faf8f5;color:#1c1b19}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 4vw;position:absolute;top:0;left:0;right:0;z-index:5;color:#fff}
+.logo{font-size:20px;font-weight:600;letter-spacing:.22em}
+.hero{position:relative;min-height:640px;background:#222 url(../ph/31817156.jpg) center/cover;color:#fff;display:flex;align-items:flex-end}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0006,#0000 30%,#000a)}
+.hero .in{position:relative;padding:0 4vw 56px;width:100%}
+.hero h1{font-size:clamp(34px,5.4vw,70px);font-weight:500;line-height:1.15;max-width:980px}
+.hero p{max-width:520px;margin:14px 0 26px;opacity:.9}
+.search{display:flex;gap:10px;flex-wrap:wrap;background:#fff;color:#1c1b19;padding:14px;border-radius:14px;max-width:820px;align-items:center}
+.search label{font-size:12px;color:#777;display:block}
+.search select,.search input[type=range]{width:100%}
+.search select{border:0;font-weight:500;background:none;padding:4px 0}
+.search .c{flex:1;min-width:150px;padding:0 10px}
+.btn{background:#1c1b19;color:#fff;border:0;border-radius:10px;padding:13px 24px;cursor:pointer;font-weight:500}
+.btn.l{background:#fff;color:#1c1b19;border:1px solid #d9d4cb}
+section{padding:60px 4vw 20px}
+h2{font-size:30px;font-weight:500}
+.sub{color:#777;font-size:14px;margin:4px 0 26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:22px}
+.card{background:#fff;border-radius:14px;overflow:hidden;border:1px solid #ece7de}
+.card .ph{aspect-ratio:4/3;background-size:cover;background-position:center;position:relative}
+.card .kind{position:absolute;top:12px;inset-inline-start:12px;background:#fff;font-size:12px;padding:3px 10px;border-radius:20px}
+.card .b{padding:16px 18px 18px}
+.card h3{font-size:18px;font-weight:500}
+.card .m{color:#777;font-size:14px;margin:2px 0 12px}
+.card .f{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.price{font-weight:600;font-size:17px}
+.empty{padding:40px;text-align:center;color:#777}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;padding:40px 4vw}
+.why div{border-top:1px solid #d9d4cb;padding-top:14px}.why b{font-weight:500;font-size:17px;display:block;margin-bottom:6px}.why span{color:#777;font-size:14px}
+footer{background:#1c1b19;color:#d9d4cb;padding:34px 4vw;margin-top:40px;font-size:14px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+</style></head><body>
+<div class="dbar"><a href="../index.html#websites" data-ar="→ رجوع" data-en="← Back">← Back</a><span class="tag" data-ar="نموذج تصميم بمحتوى تجريبي، مو موقع عميل" data-en="Design sample with demo content, not a client site">Design sample with demo content, not a client site</span><button class="langbtn">English</button></div>
+<div class="hero"><div class="top"><div class="logo">HORIZON</div></div>
+<div class="in"><h1 data-ar="بيت يشبهك، في المكان اللي تحبه" data-en="A home that fits you, where you want it">A home that fits you</h1>
+<p data-ar="فلل وشقق وتاون هاوس بتفاصيل واضحة. اختار النوع والميزانية وشوف المتاح." data-en="Villas, apartments and townhouses with clear details. Pick a type and budget.">.</p>
+<div class="search"><div class="c"><label data-ar="النوع" data-en="Type">Type</label><select id="ftype"></select></div><div class="c"><label><span data-ar="أقصى سعر" data-en="Max price">Max</span>: <b id="pv"></b></label><input type="range" id="fmax" min="80" max="400" step="10" value="400"></div><button class="btn" onclick="document.getElementById('list').scrollIntoView()" data-ar="اعرض النتائج" data-en="Show results">Show</button></div></div></div>
+<section id="list"><h2 data-ar="العقارات المتاحة" data-en="Available homes">Homes</h2><div class="sub" id="cnt"></div><div class="grid" id="grid"></div></section>
+<div class="why"><div><b data-ar="صور وتفاصيل واضحة" data-en="Clear photos and details">x</b><span data-ar="كل عقار بصور حقيقية ومساحة وعدد غرف وسعر." data-en="Every home with photos, area, rooms and price.">x</span></div><div><b data-ar="معاينة بضغطة" data-en="Viewing in one tap">x</b><span data-ar="اطلب موعد معاينة وهيوصلك تأكيد." data-en="Request a viewing and get a confirmation.">x</span></div><div><b data-ar="يشتغل على الموبايل" data-en="Works on mobile">x</b><span data-ar="تصميم متجاوب بالعربي والإنجليزي." data-en="Responsive in Arabic and English.">x</span></div></div>
+<footer><span>HORIZON</span><span data-ar="الصور من Pexels. الأسعار والعقارات تجريبية." data-en="Photos from Pexels. Listings and prices are demo content.">x</span></footer>
+<div class="modal" id="md"><div class="box"><h3 id="mt"></h3><p id="ms"></p><input class="fld" id="nm" data-ph-ar="الاسم" data-ph-en="Name"><input class="fld" id="ph" inputmode="tel" data-ph-ar="رقم الهاتف" data-ph-en="Phone"><div class="row"><button class="btn" id="ok" data-ar="أرسل الطلب" data-en="Send request">x</button><button class="btn l" id="cx" data-ar="إلغاء" data-en="Cancel">x</button></div></div></div>
+<div class="toast" id="ts"></div>
+<script src="../common.js"></script>
+<script>
+var H=[
+{id:1,k:'villa',n:['فيلا سلوى','Salwa Villa'],a:['سلوى','Salwa'],p:320,br:5,m2:520,img:'30781823'},
+{id:2,k:'villa',n:['فيلا مشرف','Mishref Villa'],a:['مشرف','Mishref'],p:390,br:6,m2:610,img:'20702842'},
+{id:3,k:'apt',n:['شقة سالمية','Salmiya Apartment'],a:['السالمية','Salmiya'],p:145,br:2,m2:118,img:'31656143'},
+{id:4,k:'apt',n:['شقة مدينة الكويت','Kuwait City Apartment'],a:['مدينة الكويت','Kuwait City'],p:98,br:1,m2:82,img:'34538288'},
+{id:5,k:'town',n:['تاون هاوس عبدالله السالم','Abdullah Al-Salem Townhouse'],a:['عبدالله السالم','Abdullah Al-Salem'],p:245,br:3,m2:260,img:'36887747'}];
+var KN={villa:['فيلا','Villa'],apt:['شقة','Apartment'],town:['تاون هاوس','Townhouse']};
+var st={type:'all',max:400},$=function(i){return document.getElementById(i)};
+function opts(){var s=$('ftype');s.innerHTML='<option value="all">'+T('الكل','All')+'</option>'+Object.keys(KN).map(function(k){return '<option value="'+k+'"'+(st.type===k?' selected':'')+'>'+T(KN[k][0],KN[k][1])+'</option>'}).join('')}
+function render(){opts();$('pv').innerHTML='<bdi dir="ltr">KWD '+st.max+'K</bdi>';var l=H.filter(function(h){return(st.type==='all'||h.k===st.type)&&h.p<=st.max});
+$('cnt').textContent=l.length+' '+T('نتيجة','results');
+$('grid').innerHTML=l.length?l.map(function(h){return '<div class="card"><div class="ph" style="background-image:url(../ph/'+h.img+'.jpg)"><span class="kind">'+T(KN[h.k][0],KN[h.k][1])+'</span></div><div class="b"><h3>'+T(h.n[0],h.n[1])+'</h3><div class="m">'+T(h.a[0],h.a[1])+' · '+h.br+' '+T('غرف','BR')+' · <bdi dir="ltr">'+h.m2+' m²</bdi></div><div class="f"><span class="price"><bdi dir="ltr">KWD '+h.p+',000</bdi></span><button class="btn" data-id="'+h.id+'">'+T('اطلب معاينة','Request viewing')+'</button></div></div></div>'}).join(''):'<div class="empty">'+T('مفيش نتائج بالفلتر ده','No homes match')+'</div>'}
+$('ftype').onchange=function(){st.type=this.value;render()};$('fmax').oninput=function(){st.max=+this.value;render()};
+var cur=null;$('grid').onclick=function(e){var b=e.target.closest('[data-id]');if(!b)return;cur=H.find(function(h){return h.id==b.dataset.id});$('mt').textContent=T(cur.n[0],cur.n[1]);$('ms').textContent=T('اكتب بياناتك وهنتواصل لتحديد موعد.','Leave your details and we will arrange a time.');$('md').classList.add('on')};
+$('cx').onclick=function(){$('md').classList.remove('on')};
+function toast(m){var t=$('ts');t.textContent=m;t.classList.add('on');setTimeout(function(){t.classList.remove('on')},3500)}
+$('ok').onclick=function(){if(!$('nm').value.trim()||!$('ph').value.trim()){toast(T('اكتب الاسم ورقم الهاتف.','Enter your name and phone.'));return}$('md').classList.remove('on');toast(T('تم (نموذج): طلب معاينة '+cur.n[0]+'. ما اتبعتش أي طلب فعلي.','Done (sample): viewing request for '+cur.n[1]+'. No real request was sent.'));$('nm').value='';$('ph').value=''};
+document.addEventListener('langchange',render);document.addEventListener('keydown',function(e){if(e.key==='Escape')$('md').classList.remove('on')});
+</script></body></html>
