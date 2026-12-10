@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://mohamed-hany-portfolio-seven.vercel.app/sitemap.xml
