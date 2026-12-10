@@ -17,11 +17,13 @@ body{background:var(--wine3);color:var(--cream);font-family:'Tajawal',sans-serif
 .serif{font-family:'Amiri',serif;font-weight:700}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1180px;margin:auto;padding:0 24px}
-header{position:fixed;inset:0 0 auto 0;z-index:20;transition:.3s}
-header.s{background:rgba(26,6,13,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header{position:fixed;inset:0 0 auto 0;z-index:20;transition:.3s;background:rgba(26,6,13,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:74px}
-.logo img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}.logo{overflow:hidden;width:56px;height:56px;border:1.5px solid var(--gold);box-shadow:0 0 0 4px rgba(233,184,102,.1),0 0 24px rgba(233,184,102,.35);border-radius:50%;display:grid;place-items:center}
-nav{display:flex;gap:30px;font-size:14px}nav a{opacity:.85;transition:.2s}nav a:hover{opacity:1;color:var(--gold2)}
+.logo img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}.logo{overflow:hidden;width:56px;height:56px;flex:none;border:1.5px solid var(--gold);box-shadow:0 0 0 4px rgba(233,184,102,.1),0 0 24px rgba(233,184,102,.35);border-radius:50%;display:grid;place-items:center}
+nav{display:flex;gap:30px;font-size:14px}nav a{opacity:.85;transition:.2s;white-space:nowrap}nav a:hover{opacity:1;color:var(--gold2)}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .nm{font-size:16px;font-weight:500;color:var(--cream);letter-spacing:.02em;white-space:nowrap}
+.mnav{display:none}
 .btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--gold);color:var(--cream);padding:12px 26px;border-radius:40px;font-size:15px;transition:.25s;background:transparent;cursor:pointer;font-family:inherit}
 .btn:hover{background:var(--gold);color:var(--wine3);box-shadow:0 0 28px rgba(233,184,102,.55)}
 .btn.fill{background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--wine3);font-weight:500}
@@ -40,6 +42,10 @@ section{padding:110px 0;position:relative}
 .sh p{color:rgba(243,228,204,.7);margin-top:10px;max-width:600px}
 .rule{width:64px;height:2px;background:linear-gradient(270deg,var(--gold),transparent);margin-top:20px}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.faqg{grid-template-columns:repeat(2,1fr)}
+.crow{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:26px;font-size:15px}
+.crow a{border:1px solid var(--line);border-radius:30px;padding:9px 20px;color:rgba(243,228,204,.92);transition:.25s}
+.crow a:hover{border-color:var(--gold);color:var(--gold2)}
 .card{background:linear-gradient(160deg,rgba(61,16,32,.75),rgba(26,6,13,.9));border:1px solid var(--line);border-radius:22px;padding:34px;position:relative;transition:.35s;overflow:hidden}
 .card:hover{transform:translateY(-6px);box-shadow:0 0 40px rgba(233,184,102,.28);border-color:var(--gold)}
 .card .n{font-size:44px;color:var(--gold);line-height:1;margin-bottom:16px;font-family:'Cormorant Garamond',serif;font-weight:600}
@@ -54,18 +60,29 @@ section{padding:110px 0;position:relative}
 .chip{position:absolute;z-index:2;top:14px;inset-inline-start:14px;font-size:11px;background:rgba(26,6,13,.75);border:1px solid var(--line);color:var(--gold2);padding:3px 12px;border-radius:20px;letter-spacing:.06em}
 .pj .tx{padding:20px 24px 24px}.pj h3{font-size:24px;font-weight:600}.pj p{font-size:14px;color:rgba(243,228,204,.7)}
 .pj .go{color:var(--gold);font-size:14px;margin-top:8px;display:inline-block}
-.note{margin-top:34px;font-size:14px;color:rgba(243,228,204,.6);border-inline-start:2px solid var(--gold);padding-inline-start:16px}
+.note{margin-top:34px;font-size:15px;color:rgba(243,228,204,.92);border:1px solid var(--line);border-inline-start:3px solid var(--gold);background:linear-gradient(160deg,rgba(61,16,32,.6),rgba(26,6,13,.85));border-radius:14px;padding:18px 22px;line-height:1.8}
 .cta{text-align:center;background:linear-gradient(180deg,var(--wine3),rgba(26,6,13,.35)),url(img/hero-tall.jpg) center 70%/cover;border-top:1px solid var(--line)}
 .cta h2{font-size:clamp(36px,5.6vw,64px);line-height:1.1;margin-bottom:18px}
 .cta p{max-width:540px;margin:0 auto 34px;color:rgba(243,228,204,.85)}
-footer{padding:34px 0;border-top:1px solid var(--line);font-size:13px;color:rgba(243,228,204,.65)}
+footer{padding:34px 0;border-top:1px solid var(--line);font-size:13px;color:rgba(243,228,204,.82)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
 .rv{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}.rv.in{opacity:1;transform:none}
 .glow{position:absolute;left:50%;top:0;width:60%;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);box-shadow:0 0 30px 6px rgba(233,184,102,.45)}
-@media(max-width:860px){nav{display:none}.grid3,.proj{grid-template-columns:1fr}section{padding:80px 0}
+@media(max-width:860px){header .nav nav{display:none}.grid3,.proj,.faqg{grid-template-columns:1fr}section{padding:70px 0}
+.brand .nm{font-size:15px}
+.mnav{display:flex;gap:22px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:0 24px 12px;font-size:14px;scrollbar-width:none}
+.mnav::-webkit-scrollbar{display:none}
+.mnav a{opacity:.9;white-space:nowrap;color:rgba(243,228,204,.92)}
 .hero:before{background:url(img/hero-tall.jpg) center top/cover;transform:none}
-.hero .ov{background:linear-gradient(180deg,rgba(42,10,20,.5) 0%,rgba(42,10,20,0) 25%,rgba(26,6,13,.0) 45%,rgba(26,6,13,.75) 78%,var(--wine3) 100%)}
-.hero{align-items:flex-start!important;min-height:100svh}.hero .wrap{padding:calc(100svh - 330px) 24px 40px}.hero:after{display:none}}
+.hero .ov{background:linear-gradient(180deg,rgba(26,6,13,.55) 0%,rgba(42,10,20,.15) 30%,rgba(26,6,13,.35) 55%,rgba(26,6,13,.8) 82%,var(--wine3) 100%)}
+.hero{align-items:flex-start!important;min-height:100svh}
+.hero .wrap{padding:calc(100svh*.30) 24px 36px}
+.hero h1{font-size:clamp(34px,9.5vw,48px)}
+.hero .sub{font-size:clamp(17px,4.6vw,20px);margin:16px 0 26px}
+.hero .btn{padding:13px 24px;font-size:15px}
+.hero:after{display:none}
+.ctas .btn{padding:13px 24px}
+footer .wrap{flex-direction:column;text-align:center;gap:12px}}
 @media(prefers-reduced-motion:reduce){.rv{transition:none;opacity:1;transform:none}html{scroll-behavior:auto}}
 </style><script defer src="https://cloud.umami.is/script.js" data-website-id="5576df29-5651-4199-b19d-c09b968ce5cf"></script>
 <script>
@@ -77,14 +94,15 @@ document.addEventListener('click', function (e) {
 });
 </script>
 </head><body>
-<header id="hd"><div class="wrap nav"><a href="/" class="logo" aria-label="Mohamed Hany"><img src="mohamed-hany.jpg" width="56" height="56" alt="Mohamed Hany, web designer in Kuwait - محمد هاني مصمم مواقع"></a>
-<nav><a href="/">الرئيسية</a><a href="/#work">معرض الأعمال</a><a href="#work">النماذج</a><a href="#features">المميزات</a><a href="#process">طريقة الشغل</a><a href="#contact">تواصل</a></nav>
-<div style="display:flex;gap:10px"><a class="btn" href="/en/web-design-kuwait.html" hreflang="en" lang="en" aria-label="English version">EN</a><a class="btn" href="https://wa.me/96551774207">تكلم معي</a></div></div></header>
+<header id="hd"><div class="wrap nav"><a href="/" class="brand" aria-label="Mohamed Hany"><span class="logo"><img src="mohamed-hany.jpg" width="56" height="56" alt="Mohamed Hany, web designer in Kuwait - محمد هاني مصمم مواقع"></span><span class="nm">Mohamed Hany</span></a>
+<nav><a href="/">الرئيسية</a><a href="/#work">معرض الأعمال</a><a href="#work">النماذج</a><a href="#features">المميزات</a><a href="#process">طريقة الشغل</a><a href="#faq">الأسئلة</a><a href="#contact">تواصل</a></nav>
+<div style="display:flex;gap:10px"><a class="btn" href="/en/web-design-kuwait.html" hreflang="en" lang="en" aria-label="English version">EN</a><a class="btn" href="https://wa.me/96551774207">تكلم معي</a></div></div>
+<div class="mnav"><a href="#work">النماذج</a><a href="#features">المميزات</a><a href="#process">طريقة الشغل</a><a href="#about">من أنا</a><a href="#faq">الأسئلة الشائعة</a><a href="#contact">تواصل</a></div></header>
 
 <div class="hero" id="top"><div class="ov"></div><div class="wrap"><div class="eyebrow">تصميم مواقع في الكويت</div>
 <h1 class="serif">تصميم مواقع للشركات والمحلات</h1>
-<p class="sub serif">موقع يعرّف زبائنك بنشاطك، يشتغل على الموبايل والكمبيوتر، بعربي أو إنجليزي أو الاتنين.</p>
-<div class="ctas"><a class="btn fill" href="https://wa.me/96551774207?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D9%86%D8%B4%D8%A7%D8%B7%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%88%D9%82%D8%B9" target="_blank" rel="noopener">اطلب موقعك على واتساب</a><a class="btn" href="#work">شوف النماذج</a></div></div></div>
+<p class="sub serif">موقع يعرّف زبائنك بنشاطك، يشتغل على الموبايل والكمبيوتر، بالعربي أو الإنجليزي أو كلتاهما.</p>
+<div class="ctas"><a class="btn fill" href="https://wa.me/96551774207?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D9%86%D8%B4%D8%A7%D8%B7%20%D9%88%D8%A3%D8%A8%D9%8A%20%D9%85%D9%88%D9%82%D8%B9" target="_blank" rel="noopener">اطلب موقعك على واتساب</a><a class="btn" href="#work">شوف النماذج</a></div></div></div>
 
 <section id="work"><div class="glow"></div><div class="wrap"><div class="sh rv"><h2 class="serif">شغل يتشاف قبل ما تطلب</h2><p>نماذج لأفكار ممكنة لنشاطك. كل نموذج بهوية وشكل مختلف، اضغط لتجربته.</p><div class="rule"></div></div>
 <div class="proj">
@@ -93,29 +111,42 @@ document.addEventListener('click', function (e) {
 <a class="pj rv" href="demos/cafe.html" target="_blank" rel="noopener"><div class="im" style="background-image:url(img/cafe.jpg)"><span class="chip">نموذج تصميم</span></div><div class="tx"><h3 class="serif">Maison Café</h3><p>مطعم وكافيه: منيو وحجز طاولات.</p><span class="go">استكشف ←</span></div></a>
 <a class="pj rv" href="demos/clinic.html" target="_blank" rel="noopener"><div class="im" style="background-image:url(img/clinic.jpg)"><span class="chip">نموذج تصميم</span></div><div class="tx"><h3 class="serif">Smile Clinic</h3><p>عيادة وحجز مواعيد أونلاين.</p><span class="go">استكشف ←</span></div></a>
 </div>
-<p class="note rv">دي نماذج تصميم أعددتها لتوضيح الأفكار الممكنة، وليست مواقع عملاء منشورة أو مشاريع تم تسليمها.</p>
+<p class="note rv">هذي نماذج تصميم جهزتها لتوضيح الأفكار الممكنة لنشاطك، وهي ليست مواقع عملاء منشورة أو مشاريع تم تسليمها.</p>
 </div></section>
 
 <section id="features"><div class="wrap"><div class="sh rv"><h2 class="serif">وش يميز شغلي</h2><div class="rule"></div></div>
 <div class="grid3">
 <div class="card rv"><div class="n">01</div><h3>يشتغل على كل جهاز</h3><p>شكل يناسب الموبايل والكمبيوتر، وسرعة فتح عالية.</p></div>
-<div class="card rv"><div class="n">02</div><h3>عربي أو إنجليزي أو الاتنين</h3><p>موقعك بلغة زبائنك، مع اتجاه الكتابة الصحيح لكل لغة.</p></div>
+<div class="card rv"><div class="n">02</div><h3>بالعربي أو الإنجليزي أو كلتاهما</h3><p>موقعك بلغة زبائنك، مع اتجاه الكتابة الصحيح لكل لغة.</p></div>
 <div class="card rv"><div class="n">03</div><h3>تواصل مباشر</h3><p>زر أو نموذج تواصل ورابط واتساب يوصل الطلب لك فورًا.</p></div>
 <div class="card rv"><div class="n">04</div><h3>واجهات UI/UX سهلة</h3><p>تصميم واضح يخلّي الزائر يوصل للي يبيه بسرعة.</p></div>
 <div class="card rv"><div class="n">05</div><h3>نشر على رابط شغال</h3><p>موقعك ينزل على رابط حقيقي تقدر تشاركه من أول يوم.</p></div>
 <div class="card rv"><div class="n">06</div><h3>فيلم يعرض موقعك</h3><p>اختياري: فيلم قصير يعرض موقعك بالحركة للنشر في إنستغرام وواتساب.</p></div>
 </div></div></section>
 
-<section id="process" style="background:var(--wine)"><div class="wrap"><div class="sh rv"><h2 class="serif">من فكرتك لحد موقع شغال</h2><div class="rule"></div></div>
+<section id="process" style="background:var(--wine)"><div class="wrap"><div class="sh rv"><h2 class="serif">من فكرتك إلى موقع شغال</h2><div class="rule"></div></div>
 <div class="grid3">
-<div class="card rv"><div class="n">1</div><h3>الفكرة والطلب</h3><p>تحكيلي عن نشاطك وهدف الموقع.</p></div>
-<div class="card rv"><div class="n">2</div><h3>التصور</h3><p>أجهّز الشكل والألوان وترتيب الصفحة، وتقول رأيك.</p></div>
-<div class="card rv"><div class="n">3</div><h3>التنفيذ</h3><p>أنفذ الموقع، وتبعتلي ملاحظاتك على التفاصيل.</p></div>
-<div class="card rv"><div class="n">4</div><h3>النشر والتسليم</h3><p>أنشر على رابط شغال وأسلّمك اللي اتفقنا عليه.</p></div>
+<div class="card rv"><div class="n">1</div><h3>الفكرة والطلب</h3><p>تحكي لي عن نشاطك وهدفك من الموقع.</p></div>
+<div class="card rv"><div class="n">2</div><h3>التصور</h3><p>أجهز الشكل والألوان وترتيب الصفحة، وتقول لي رأيك.</p></div>
+<div class="card rv"><div class="n">3</div><h3>التنفيذ</h3><p>أنفذ الموقع، وترسل لي ملاحظاتك على التفاصيل.</p></div>
+<div class="card rv"><div class="n">4</div><h3>النشر والتسليم</h3><p>أنشر الموقع على رابط شغال وأسلمك كل شي اتفقنا عليه.</p></div>
 </div></div></section>
 
-<section class="cta" id="contact"><div class="wrap rv"><h2 class="serif">عندك نشاط وعايز موقع؟</h2><p>احكي لي عن نشاطك. التفاصيل والمدة بنحددها مع بعض بعد ما أفهم طلبك.</p>
-<div class="ctas" style="justify-content:center"><a class="btn fill" href="https://wa.me/96551774207?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D9%86%D8%B4%D8%A7%D8%B7%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%88%D9%82%D8%B9" target="_blank" rel="noopener">اطلب موقعك على واتساب</a></div></div></section>
+<section id="about"><div class="wrap"><div class="sh rv"><h2 class="serif">من أنا</h2><div class="rule"></div></div>
+<div class="card rv" style="max-width:760px"><h3 style="margin-bottom:12px">محمد هاني، مصمم ومطور مواقع في الكويت</h3><p style="font-size:16px;line-height:1.9">أنا محمد هاني، أصمم وأنفذ مواقع للشركات والمحلات في الكويت تحت علامة Creovista. أشتغل معك من الفكرة إلى النشر: شكل يناسب نشاطك، محتوى واضح بالعربي أو الإنجليزي، وموقع سريع يشتغل على الموبايل والكمبيوتر، مع زر تواصل مباشر يوصل طلبات زبائنك لك أول بأول.</p></div></div></section>
+
+<section id="faq" style="background:var(--wine)"><div class="wrap"><div class="sh rv"><h2 class="serif">أسئلة شائعة</h2><div class="rule"></div></div>
+<div class="grid3 faqg">
+<div class="card rv"><h3>كم تستغرق مدة التنفيذ؟</h3><p>تعتمد على حجم الموقع ومحتواه. بعد ما أفهم طلبك، أحدد معك مدة واضحة قبل البدء.</p></div>
+<div class="card rv"><h3>هل الموقع يشتغل على الموبايل؟</h3><p>نعم، كل موقع أصممه يشتغل على الموبايل والكمبيوتر والجوال اللوحي بنفس الجودة.</p></div>
+<div class="card rv"><h3>هل أقدر أطلب تعديلات أثناء الشغل؟</h3><p>أكيد. أرسل لك التصور والتنفيذ أول بأول، وتعدل على التفاصيل إلى أن يعجبك الشكل النهائي.</p></div>
+<div class="card rv"><h3>هل تساعدني بالمحتوى والنصوص؟</h3><p>نعم، أساعدك بصياغة نصوص الموقع بالعربي أو الإنجليزي بما يناسب نشاطك وزبائنك.</p></div>
+<div class="card rv"><h3>كيف أطلب موقعي؟</h3><p>تواصل معي على واتساب أو البريد، احكي لي عن نشاطك، ونبدأ من هناك.</p></div>
+</div></div></section>
+
+<section class="cta" id="contact"><div class="wrap rv"><h2 class="serif">عندك نشاط وتبي موقع؟</h2><p>احكي لي عن نشاطك. التفاصيل والمدة نحددها مع بعض بعد ما أفهم طلبك.</p>
+<div class="ctas" style="justify-content:center"><a class="btn fill" href="https://wa.me/96551774207?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D9%86%D8%B4%D8%A7%D8%B7%20%D9%88%D8%A3%D8%A8%D9%8A%20%D9%85%D9%88%D9%82%D8%B9" target="_blank" rel="noopener">اطلب موقعك على واتساب</a></div>
+<div class="crow"><a href="mailto:mh6674236@gmail.com" dir="ltr">mh6674236@gmail.com</a><a href="tel:+96551774207" dir="ltr">+965 5177 4207</a></div></div></section>
 <footer><div class="wrap"><span>© 2026 Mohamed Hany · <a href="/">الرئيسية</a> · <a href="/en/web-design-kuwait.html" hreflang="en" lang="en">English</a> · <a href="web-design-restaurants-kuwait.html">للمطاعم</a> · <a href="web-design-clinics-kuwait.html">للعيادات</a> · <a href="web-design-real-estate-kuwait.html">للعقارات</a></span><span>مصمم ومطوّر مواقع، الكويت</span><span><a href="https://www.instagram.com/mohamed_hany_creovista/" target="_blank" rel="me noopener">Instagram</a> · <a href="https://www.linkedin.com/in/mohamed-hany-165390452" target="_blank" rel="me noopener">LinkedIn</a> · <a href="https://github.com/mh6674236-beep" target="_blank" rel="me noopener">GitHub</a></span><p lang="en" dir="ltr" style="width:100%;margin:0;opacity:.7;text-align:center">Mohamed Hany, web designer and developer in Kuwait. Websites for companies and shops, in Arabic and English.</p></div></footer>
 <script>
 var hd=document.getElementById('hd');addEventListener('scroll',function(){hd.classList.toggle('s',scrollY>40)});
